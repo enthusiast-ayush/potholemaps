@@ -1,0 +1,10 @@
+[
+  "tests/test_api.py::test_ai_missing_weights_graceful_fallback_and_no_fake_metrics",
+  "tests/test_api.py::test_ai_pipeline_with_mocked_yolo_output_unit",
+  "tests/test_api.py::test_citizen_reporting_rbac_duplicate_detection_and_verification",
+  "tests/test_api.py::test_haversine_distance_accuracy",
+  "tests/test_api.py::test_health_and_registration_auth_flow",
+  "tests/test_api.py::test_map_viewport_nearby_roads_search_updates_and_pothole_aware_routing",
+  "tests/test_api.py::test_repair_workflow_and_completion_verification",
+  "tests/test_api.py::test_seed_demo_data_reset_notifications_users_and_file_protection"
+]

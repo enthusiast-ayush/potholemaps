@@ -1,0 +1,8 @@
+# Optional / AI Computer Vision Dependencies (YOLOv8 + PyTorch + OpenCV)
+# Note: As of Python 3.14 on some platforms, PyTorch/Ultralytics wheels may require Python 3.11-3.13
+# or pre-release wheels. The backend degrades gracefully when AI libraries or weights are absent.
+-r requirements.txt
+opencv-python-headless>=4.10.0
+torch>=2.5.0
+ultralytics>=8.3.0
+psycopg[binary]>=3.2.0
